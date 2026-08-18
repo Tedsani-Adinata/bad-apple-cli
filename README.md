@@ -48,7 +48,3 @@ python output/badapple_player.py
 ```
 
 It auto-scales to your terminal size. Run with `-h` for playback options (loop, color, scaling...).
-
-## License
-
-MIT — do whatever you want with it.
