@@ -1,4 +1,4 @@
-# Bad Apple CLI
+﻿# Bad Apple CLI
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -6,7 +6,7 @@
 Turn any video into a single Python script that plays in your terminal. The generated script needs no dependencies, only Python.
 
 <p align="center">
-  <img src="assets/demo.gif" alt="Bad Apple playing in a terminal with the braille renderer" width="480">
+  <img src="assets/demo.gif" alt="Bad Apple playing in a terminal with the braille renderer" width="640">
 </p>
 
 Built for [Bad Apple!!](https://en.wikipedia.org/wiki/Bad_Apple!!) (sample video included), but it works with any video OpenCV can open.
@@ -57,8 +57,8 @@ python output/badapple_player.py --renderer ascii
 | Renderer | Look |
 | --- | --- |
 | `braille` (default) | Most detailed, 2x4 pixels per character |
-| `half-block` | Solid pixels using `▀` |
-| `ascii` | Wide blocks using `██` |
+| `half-block` | Solid pixels using `â–€` |
+| `ascii` | Wide blocks using `â–ˆâ–ˆ` |
 | `source-code` | Brackets using `[]` |
 
 Run `python src/encode.py -h` or `python output/badapple_player.py -h` for all flags.
