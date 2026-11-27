@@ -1,4 +1,4 @@
-﻿# Bad Apple CLI
+# Bad Apple CLI
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
