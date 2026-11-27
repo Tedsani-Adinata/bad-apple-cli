@@ -2,6 +2,10 @@
 
 Turn any video into a single Python script that plays in your terminal. The generated script needs no dependencies, only Python.
 
+<p align="center">
+  <img src="assets/demo.gif" alt="Bad Apple playing in a terminal with the braille renderer" width="480">
+</p>
+
 Built for [Bad Apple!!](https://en.wikipedia.org/wiki/Bad_Apple!!) (sample video included), but it works with any video OpenCV can open.
 
 ## Install
